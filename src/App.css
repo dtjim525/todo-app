@@ -1,0 +1,115 @@
+/* .card{
+  background-color: aqua;
+  padding: 20px;
+  border-radius: 10px;
+  align-content: left;
+  margin: 10px;
+} */
+
+/* 
+body{
+  margin: 0;
+  background-color: rgb(196, 120, 8);
+}
+
+.container{
+  width: 400px;
+  margin: 50px auto;
+  background: blue;
+  border-radius: 10px;
+}
+
+h1{
+  text-align: center;
+}
+
+input{
+  width: 70%;
+  padding: 10px;
+}
+
+button{
+  padding: 10px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.task{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eee;
+  padding: 10px;
+  margin-top: 10px;
+} */
+
+body {
+  background-image: url("./plantbackground.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.container{
+    width: 400px;
+    margin: 50px auto;
+    background: rgb(21, 89, 4);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.5);
+}
+
+h1{
+    text-align: center;
+    color: #ffffff;
+}
+
+input{
+    width: 70%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #2d2d2d;
+    color: white;
+    font-size: 16px;
+}
+
+button{
+    padding: 10px 15px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #318cd7;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #651fff;
+}
+
+.task{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2a2a2a;
+    padding: 12px;
+    border-radius: 6px;
+    margin-top: 10px;
+    color: white;
+}
+
+.task button{
+    background-color: #eca40b;
+}
+
+.task button:hover{
+    background-color: #fd9104;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
